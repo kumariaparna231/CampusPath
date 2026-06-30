@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusPath | Student Admission Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-banner">
+  <span>✨ Student-made admission guide</span>
+  <span>Explore courses • Facilities • FAQs • Guidance</span>
+</div>
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-mark">C</span>
+      <div>
+        <h1>CampusPath</h1>
+        <p>Student Admission Guide</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#help-desk" id="helpDeskLink">Help Desk</a>
+      <a href="#support-creator">Support</a>
+      <a href="#readiness">Readiness</a>
+      <a href="#courses">Course Finder</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#faq">FAQ</a>
+      <a href="#enquiry">Enquiry</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="badge">Student-made guide for admission seekers</p>
+        <h2>
+           Confused about <br>
+        <span>college admission?</span>
+       </h2>
+        <p class="hero-text">
+  Explore courses, campus life, facilities, FAQs and admission guidance in one
+  simple place. Built by a student to help future students make a confident
+  decision.
+</p>
+<div class="scroll-hint">
+  <span></span>
+  Scroll to explore   
+</div>
+<div class="hero-buttons">
+  <a href="#courses" class="btn primary">Start Exploring</a>
+  <a href="#enquiry" class="btn secondary">Ask a Question</a>
+  <a 
+    href="https://wa.me/?text=Confused%20about%20college%20admission%3F%20Use%20CampusPath%20-%20a%20free%20student-made%20admission%20help%20guide.%20LINK_HERE"
+    class="btn secondary"
+    target="_blank">
+    Share on WhatsApp
+  </a>
+</div>
+
+<div class="mini-stats">
+  <div>
+    <h3>01</h3>
+    <p>Find suitable course</p>
+  </div>
+
+  <div>
+    <h3>02</h3>
+    <p>Explore student life</p>
+  </div>
+
+  <div>
+    <h3>03</h3>
+    <p>Ask admission doubts</p>
+  </div>
+</div>
+</div>
+
+      <div class="hero-card">
+        <h3>What this guide helps with</h3>
+        <ul>
+          <li>Choose a suitable branch</li>
+          <li>Understand campus facilities</li>
+          <li>Explore student life</li>
+          <li>Clear common admission doubts</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="intro">
+      <h2>Why CampusPath?</h2>
+      <p>
+        Many students feel confused before taking admission. CampusPath gives a simple student point of view,
+        so students and parents can explore important information before visiting the college.
+      </p>
+    </section>
+
+    <section id="courses" class="section">
+  <div class="section-heading">
+    <p class="tag">Interactive</p>
+    <h2>Course Finder</h2>
+    <p>Select your interest and get a simple branch suggestion.</p>
+  </div>
+
+  <div class="finder">
+    <div class="options">
+      <button type="button" onclick="showSuggestion('coding')">Coding & Software</button>
+      <button type="button" onclick="showSuggestion('electronics')">Electronics & Circuits</button>
+      <button type="button" onclick="showSuggestion('business')">Business & Management</button>
+      <button type="button" onclick="showSuggestion('projects')">Projects & Innovation</button>
+      <button type="button" onclick="showSuggestion('unsure')">Not Sure Yet</button>
+    </div>
+
+    <div class="suggestion" id="suggestionBox">
+      <h3>Your suggestion will appear here</h3>
+      <p>Choose any interest to explore a possible path.</p>
+    </div>
+  </div>
+</section>
+<section id="help-desk" class="section help-desk">
+  <div class="section-heading">
+    <p class="tag">Free Student Support</p>
+    <h2>Student Help Desk</h2>
+    <p>
+      Confused about branch, documents, college visit or admission questions?
+      Ask your doubt and get simple student-level guidance.
+    </p>
+  </div>
+
+  <div class="help-grid">
+    <div class="help-card">
+      <h3>🎯 Branch Confusion</h3>
+      <p>Understand which course may match your interest before taking admission.</p>
+    </div>
+
+    <div class="help-card">
+      <h3>📄 Documents Checklist</h3>
+      <p>Know what documents you should confirm before visiting the admission cell.</p>
+    </div>
+
+    <div class="help-card">
+      <h3>🏫 Campus Visit Questions</h3>
+      <p>Get a list of important questions to ask during college visit or counselling.</p>
+    </div>
+  </div>
+
+  <div class="help-note">
+    <strong>Note:</strong>
+    This is free student-level guidance, not official admission counselling.
+    For final fees, eligibility, documents and admission confirmation, contact the official admission cell.
+  </div>
+</section>
+     <section id="readiness" class="section">
+  <div class="section-heading">
+    <p class="tag">Unique Tool</p>
+    <h2>Admission Readiness Score</h2>
+    <p>Check how ready you are before taking admission.</p>
+  </div>
+
+  <div class="readiness-box">
+    <div class="checklist">
+      <label class="check-item">
+        <input type="checkbox" class="ready-check">
+        <span>I have selected my preferred branch/course</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" class="ready-check">
+        <span>I have checked required admission documents</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" class="ready-check">
+        <span>I have discussed fees/scholarship with parents</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" class="ready-check">
+        <span>I have visited or contacted the college</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" class="ready-check">
+        <span>I have asked my important admission doubts</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" class="ready-check">
+        <span>I have compared my interest with the course</span>
+      </label>
+    </div>
+
+    <div class="score-card">
+      <h3 id="scoreText">0%</h3>
+      <p id="scoreMessage">Start checking your admission readiness.</p>
+
+      <div class="score-bar">
+        <div id="scoreFill"></div>
+      </div>
+
+      <button class="btn primary" onclick="calculateReadiness()">Check My Score</button>
+    </div>
+  </div>
+</section>
+    <section id="facilities" class="section">
+      <div class="section-heading">
+        <p class="tag">Explore</p>
+        <h2>College Life & Facilities</h2>
+        <p>Important things students usually look for before admission.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <span>🔬</span>
+          <h3>Labs</h3>
+          <p>Practical learning spaces where students can understand concepts through hands-on work.</p>
+        </article>
+
+        <article class="card">
+          <span>📚</span>
+          <h3>Library</h3>
+          <p>A focused study environment for books, notes, references and exam preparation.</p>
+        </article>
+
+        <article class="card">
+          <span>💡</span>
+          <h3>Projects</h3>
+          <p>Students can build ideas, participate in exhibitions and improve their technical skills.</p>
+        </article>
+
+        <article class="card">
+          <span>🎤</span>
+          <h3>Events</h3>
+          <p>Technical and cultural activities help students build confidence, teamwork and presentation skills.</p>
+        </article>
+
+        <article class="card">
+          <span>🤝</span>
+          <h3>Student Life</h3>
+          <p>College life is also about friends, teamwork, confidence and learning beyond classrooms.</p>
+        </article>
+
+        <article class="card">
+          <span>🚀</span>
+          <h3>Career Growth</h3>
+          <p>Students can focus on skills, projects, communication and placement preparation from early semesters.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="section-heading">
+        <p class="tag">Help</p>
+        <h2>Admission FAQs</h2>
+        <p>Common questions students may have before taking admission.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>How should I choose a branch?</summary>
+          <p>Start with your interest. If you like coding, explore CSE/IT. If you like circuits, IoT and communication, explore ECE. If you are unsure, talk to seniors, teachers and admission counsellors before deciding.</p>
+        </details>
+
+        <details>
+          <summary>Should I visit the college before admission?</summary>
+          <p>Yes. Visiting the campus helps you understand the environment, facilities, distance, departments and student support better.</p>
+        </details>
+
+        <details>
+          <summary>What should I ask during admission enquiry?</summary>
+          <p>Ask about course details, fees, scholarship options, documents, labs, training, placement support, transport, hostel and important dates.</p>
+        </details>
+
+        <details>
+          <summary>Is this an official college website?</summary>
+          <p>No. This is a student-made admission guide. For official admission details, students should contact the college admission cell.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="enquiry" class="section enquiry-section">
+      <div class="section-heading">
+        <p class="tag">Connect</p>
+        <h2>Ask Your Doubt</h2>
+<p>Have a doubt about branch, documents, campus visit or admission readiness? Ask here.</p>
+      </div>
+
+      <form class="enquiry-form" id="enquiryForm">
+        <label>
+          Student Name
+          <input type="text" id="name" placeholder="Enter your name" required />
+        </label>
+
+        <label>
+          Class 12th Stream / Current Course
+          <input type="text" id="stream" placeholder="Example: PCM, Commerce, Diploma" required />
+        </label>
+
+        <label>
+          Interested Course
+          <select id="course" required>
+            <option value="">Select course interest</option>
+            <option>B.Tech CSE/IT</option>
+            <option>B.Tech ECE</option>
+            <option>Management</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+
+        <label>
+          Question
+          <textarea id="question" rows="4" placeholder="Write your question here..." required></textarea>
+        </label>
+
+        <button type="submit" class="btn primary">Submit Doubt</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </section>
+<section id="support-creator" class="section support-creator">
+  <div class="section-heading">
+    <p class="tag">Support the Initiative</p>
+    <h2>How CampusPath Helps You and Supports Me</h2>
+    <p>
+      CampusPath is free for students. If this guide helps you, you can support this student initiative by sharing it with others or contacting me for guidance.
+    </p>
+  </div>
+
+  <div class="support-grid">
+    <div class="support-card">
+      <h3>🤝 Share With Students</h3>
+      <p>
+        If you know someone confused about admission, share CampusPath with them.
+        More students using it means this initiative can reach the right people.
+      </p>
+    </div>
+
+    <div class="support-card">
+      <h3>💬 Ask Your Doubt</h3>
+      <p>
+        Students can ask basic doubts about branch confusion, documents, campus visit questions and admission readiness.
+      </p>
+    </div>
+
+    <div class="support-card">
+      <h3>🌟 Give Credit</h3>
+      <p>
+        If CampusPath helps you, mention or refer this student-made guide. It helps me grow this project further.
+      </p>
+    </div>
+  </div>
+
+  <div class="support-note">
+    <p>
+      Created by <strong>Aparna Kumari</strong> as a free student initiative.
+      For official admission confirmation, always contact the official admission cell.
+    </p>
+  </div>
+</section>
+    <section class="creator">
+      <div>
+        <p class="tag">Created by</p>
+        <h2>Aparna Kumari</h2>
+        <p>ECE Student, IES College, Bhopal</p>
+        <p>
+          A student initiative to help future students explore admission-related information in a simple and helpful way.
+        </p>
+        <p>
+  CampusPath is created to help admission-seeking students understand important things before taking admission. 
+  It is a student initiative for guidance and awareness.
+</p>
+      </div>
+    </section>
+
+    <section class="disclaimer">
+  <strong>Disclaimer:</strong>
+  This is a student-made admission help guide, not official admission counselling.
+  For final fees, eligibility, documents and admission confirmation, please contact the official admission cell.
+</section>
+  </main>
+
+  <footer>
+  <p>© 2026 CampusPath | Student-Made Admission Help Guide | Version 1.0</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
